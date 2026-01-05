@@ -2,7 +2,7 @@
 import { PageData } from './types';
 
 export const COMMON_DATA: PageData = {
-  title: "⚠️ PLANO PERSONALIZADO PRONTO!",
+  title: "⚠️PLANO PERSONALIZADO⚠️",
   subtitle: "Ajustamos as doses exatas com base no seu perfil para resultados em até 7 dias.",
   oldPrice: "R$97,00",
   newPrice: "R$49,99",

@@ -33,8 +33,8 @@ const VariationHighUrgency: React.FC<Props> = ({ data }) => {
       </div>
 
       <main className="max-w-xl mx-auto px-4 py-8">
-        <div className="text-center mb-6">
-          <h1 className="text-3xl md:text-4xl font-black italic uppercase leading-tight mb-2 text-zinc-900 tracking-tighter">
+        <div className="text-center mb-6 overflow-hidden">
+          <h1 className="text-[22px] sm:text-3xl md:text-4xl font-black italic uppercase leading-tight mb-2 text-zinc-900 tracking-tighter whitespace-nowrap">
             {data.title}
           </h1>
           <p className="text-zinc-500 text-xs md:text-sm font-bold max-w-sm mx-auto opacity-80 uppercase tracking-widest">

@@ -47,10 +47,15 @@ const QuizForm: React.FC<QuizFormProps> = ({ onComplete }) => {
 
       <div className="max-w-md w-full pt-16 pb-10">
         <div className="text-center mb-8">
-          <h1 className="text-3xl md:text-4xl font-black italic uppercase leading-tight mb-2 text-zinc-900 tracking-tighter">
-            RECEITA DO BICARBONATO
+          <h1 className="flex flex-col items-center leading-none mb-4">
+            <span className="text-2xl md:text-3xl font-black uppercase text-zinc-900 tracking-tight">
+              RECEITA DO
+            </span>
+            <span className="text-4xl md:text-5xl font-black uppercase italic text-[#22a44a] tracking-tighter">
+              BICARBONATO
+            </span>
           </h1>
-          <p className="text-zinc-500 font-bold text-xs md:text-sm uppercase tracking-widest opacity-80">
+          <p className="text-zinc-500 font-bold text-[10px] md:text-xs uppercase tracking-[0.15em] leading-relaxed max-w-[280px] mx-auto opacity-80">
             Ajustaremos as doses para o seu caso específico.
           </p>
         </div>
